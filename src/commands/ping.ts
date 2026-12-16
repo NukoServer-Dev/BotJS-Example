@@ -1,7 +1,7 @@
-import type { CommandContext } from "@nekodev123/botjs";
+import type { CommandContext, Commands } from "@nekodev123/botjs";
 
 const commandName = "ping";
-const commandData = {
+const commandData: Commands = {
   name: "ping",
   description: "Pingを測定します。",
   options: [],
